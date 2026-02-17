@@ -1,0 +1,14 @@
+{
+  "name": "game-of-life",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": "^22.22.0"
+  },
+  "scripts": {
+    "start": "node index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
