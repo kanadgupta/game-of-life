@@ -4,6 +4,8 @@ built during an [rc pairing session](https://www.recurse.com/manual#sub-sec-pair
 
 ## getting started
 
+install node.js v22, clone this repo, and run the following:
+
 ```
 npm start
 ```
